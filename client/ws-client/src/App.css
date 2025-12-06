@@ -1,0 +1,9 @@
+body {
+  background-color: gray;
+  align-items: center;
+  vertical-align: middle;
+}
+* {
+  margin: 0;
+  padding: 0;
+}
